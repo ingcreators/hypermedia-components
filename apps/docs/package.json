@@ -26,7 +26,7 @@
   "devDependencies": {
     "htmx-ext-sse": "^2.2.4",
     "htmx.org": "^2.0.11",
-    "starlight-links-validator": "^0.27.0",
-    "vitest": "^5.0.4"
+    "starlight-links-validator": "^0.27.1",
+    "vitest": "^5.1.2"
   }
 }
