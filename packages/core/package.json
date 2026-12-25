@@ -108,17 +108,17 @@
     }
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.64.0",
+    "@playwright/test": "^1.66.1",
     "esbuild": "^0.28.2",
-    "eslint": "^10.12.0",
-    "globals": "^17.13.0",
-    "jsdom": "^30.1.2",
-    "stylelint": "^17.16.0",
-    "stylelint-config-standard": "^40.0.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.4"
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "customElements": "custom-elements.json"
 }
